@@ -1,0 +1,20 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Editor</title></head>
+<body>
+  <div id="container" style="border:1px solid #ccc;padding:12px;width:320px">
+    <img id="photo" src="photo.jpg" alt="Foto" style="width:100%;height:auto">
+    <h3 id="text">Texto editable</h3>
+  </div>
+
+  <hr>
+  <label>Imagen URL: <input id="imgInput" type="text" value="photo.jpg"></label><br>
+  <label>Texto: <input id="textInput" type="text" value="Texto editable"></label>
+
+  <script>
+    const imgInput = document.getElementById('imgInput'), textInput = document.getElementById('textInput');
+    imgInput.addEventListener('input', ()=> document.getElementById('photo').src = imgInput.value);
+    textInput.addEventListener('input', ()=> document.getElementById('text').textContent = textInput.value);
+  </script>
+</body>
+</html>
